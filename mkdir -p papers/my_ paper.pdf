@@ -1,6 +1,0 @@
-# 1. تحويل صفحات PDF إلى صور PNG
-python tools/pdf_render.py papers/my_paper/paper.pdf
-
-# 2. تحويل PDF إلى Markdown وتنظيم الأقسام والمراجع
-python tools/api_mathpix.py papers/my_paper/paper.pdf
-python tools/organize_paper.py --paper-file papers/my_paper/paper.pdf
